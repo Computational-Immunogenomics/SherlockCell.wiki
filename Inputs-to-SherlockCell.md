@@ -7,6 +7,7 @@ The input parameters for SherlockCell are passed throught a samplesheet TSV file
 
 In the `cell_origin` field it is important to include Malignant cells if they are present in the annotation, so they are included as query for SwiftCNV. The `sample_type_key` is and adata.obs column where the type of sample has to be specified as 'tumor' or 'normal'.
 
+### Config file
 Some parameters can also be set as default in the config file. Moreover, the parameters for SwiftCNV can be defined from here as well.
 
 ```
