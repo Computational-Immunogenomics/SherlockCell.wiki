@@ -1,0 +1,1 @@
+To identify malignant cells, three independent scores are calculated from the CNV matrix.
