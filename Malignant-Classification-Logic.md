@@ -29,7 +29,7 @@ To calculate the weighted correlation score, the value of each chromosome arm in
 
 </figure>
 <img width="572" height="68" alt="correlation_score" src="https://github.com/user-attachments/assets/1ca403ab-0cad-41d9-b887-57e8cb8388cd" />
-<figcaption><sub><i>Malignant reference signature used for weighted Pearson correlation. At the end every cell gets a correlation score.</i></sub></figcaption><br>
+    <figcaption><sub><i>Malignant reference signature used for weighted Pearson correlation. At the end every cell gets a correlation score.</i></sub></figcaption><br>
 </figure>
 
 ### Distance to centroids​
