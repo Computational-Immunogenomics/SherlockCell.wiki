@@ -15,7 +15,7 @@ Hotspot arms are defined as chromosome arms deviating by more than 3 median abso
 <br>
 
 ## Selection of malignant and normal reference cells
-Taking only the hotspot chromosome arms, a set of "canonical" malignant and normal cells is defined. This is done by calculating a total CNV burden for each cell by taking the absolute value of the CNV values across the selected hotspot arms. Absolute values ensure that both copy-number gains and losses contribute positively. 
+Taking only the hotspot chromosome arms, a set of "canonical" malignant and normal reference cells is defined. This is done by calculating a total CNV burden for each cell by taking the absolute value of the CNV values across the selected hotspot arms. Absolute values ensure that both copy-number gains and losses contribute positively. Reference cells are selected if they are above or below the 95th or 5th percentile respectively. For clarity, these cells are selected from the CNV matrix and are not related to the reference and query group from SwiftCNV. Using the selected canonical cells, malignant and normal reference signatures are created by averaging the CNV values across cells.
 
 ## CNV-based classification
 
@@ -25,9 +25,16 @@ To identify malignant cells, three independent scores are calculated to generate
 3.  KNN cosine distance
 
 ### Weighted correlation​ score
+To calculate the weighted correlation score, the value of each chromosome arm in the malignant reference signature is used as the weight in the Pearson correlation. 
 
+</figure>
+<img width="572" height="68" alt="correlation_score" src="https://github.com/user-attachments/assets/1ca403ab-0cad-41d9-b887-57e8cb8388cd" />
+<figcaption><sub><i>Malignant reference signature used for weighted Pearson correlation. At the end every cell gets a correlation score.</i></sub></figcaption><br>
+</figure>
 
+### Distance to centroids​
 
+### KNN cosine distance
 
 
 
