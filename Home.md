@@ -1,5 +1,8 @@
 # SherlockCell: Nextflow pipeline for malignant cell identification from tumor scRNA-seq data
 
+<br>
+
+
 <p align="center">
   <img width="650" height="232" alt="pipeline_sherlockimage" src="https://github.com/user-attachments/assets/22afc4e7-466b-4144-8141-34b21c0f3995" />
 </p>
