@@ -8,7 +8,7 @@ Hotspot arms are defined as chromosome arms deviating by more than 3 median abso
 <br>
 
 <figure align="center">
-<img width="1433" height="343" alt="heatmap_hotspots" src="https://github.com/user-attachments/assets/0a2cd2a8-5322-4955-ae4c-45a7eae44717" />
+<img width="1433" height="243" alt="heatmap_hotspots" src="https://github.com/user-attachments/assets/0a2cd2a8-5322-4955-ae4c-45a7eae44717" />
   <figcaption><sub><i>Left plot shows the CNV heatmap with signal smoothed by chromosome arms. On the right, a boxplot comparing CNV values by reference and query groups, where hotspot chromosome arms are highlighted in bold.</i></sub></figcaption><br>
 </figure>
 
