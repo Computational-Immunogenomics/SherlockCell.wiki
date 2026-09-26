@@ -9,6 +9,7 @@ Hotspot arms are defined as chromosome arms deviating by more than 3 median abso
 
 <figure align="center">
 <img width="1033" height="250" alt="heatmap_hotspots" src="https://github.com/user-attachments/assets/0a2cd2a8-5322-4955-ae4c-45a7eae44717" />
+<br><br>
   <figcaption><sub><i>Left plot shows the CNV heatmap with signal smoothed by chromosome arms. On the right, a boxplot comparing CNV values by reference and query groups, where hotspot chromosome arms are highlighted in bold.</i></sub></figcaption><br>
 </figure>
 
@@ -29,6 +30,7 @@ To calculate the weighted correlation score, the value of each chromosome arm in
 
 </figure>
 <img width="572" height="68" alt="correlation_score" src="https://github.com/user-attachments/assets/1ca403ab-0cad-41d9-b887-57e8cb8388cd" />
+<br><br>
     <figcaption><sub><i>Malignant reference signature used for weighted Pearson correlation. At the end every cell gets a correlation score.</i></sub></figcaption><br>
 </figure>
 
@@ -38,8 +40,9 @@ For the normal and malignant reference cells, a centroid is calculated by averag
 
 
 </figure>
-<img width="811" height="480" alt="distance_centroids" src="https://github.com/user-attachments/assets/342c88e5-196d-4ac5-9c43-c695f7110af7" />
- <figcaption><sub><i>Distance to centroids calculation. Malginant and normal centroids (left). For each cell (lightblue), the clipped to each centroid is calculated (right) </i></sub></figcaption><br>
+ <img width="900" height="480" alt="distance_centroids" src="https://github.com/user-attachments/assets/cf024d51-5533-4a43-9304-5d9219ed5eea" />
+ <br><br>
+ <figcaption><sub><i>Distance to centroids calculation. Malginant and normal centroids (left). For each cell (lightblue), the clipped to each centroid is calculated (right). </i></sub></figcaption><br>
 </figure>
 
 <br>
