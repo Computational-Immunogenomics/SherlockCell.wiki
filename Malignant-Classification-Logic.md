@@ -34,13 +34,19 @@ To calculate the weighted correlation score, the value of each chromosome arm in
 
 ### Distance to centroids​
 
-For the normal and malignant reference cells, a centroid is calculated by averaging CNV values across the hotspot arms matrix. A total distance value is obtained by adding up all the values from each chr arm. The score is finally calculated by  
+For the normal and malignant reference cells, a centroid is calculated by averaging CNV values across the hotspot arms matrix. A distance is obtained by substracting the reference values to the query. However, if the distance of a cell in a chr arm exceeds the reference value, it is set to 0. A total distance value for each cell is obtained by adding up all the values from each chr arm. 
 
 
 </figure>
-<img width="1811" height="832" alt="distance_centroids" src="https://github.com/user-attachments/assets/342c88e5-196d-4ac5-9c43-c695f7110af7" />
+<img width="811" height="480" alt="distance_centroids" src="https://github.com/user-attachments/assets/342c88e5-196d-4ac5-9c43-c695f7110af7" />
  <figcaption><sub><i>Distance to centroids calculation. Malginant and normal centroids (left). For each cell (lightblue), the clipped to each centroid is calculated (right) </i></sub></figcaption><br>
 </figure>
+
+<br>
+
+To get a scaled score between 0 and 1, a distance ratio is calculated for each cell by dividing the distance to the normal centroid by the total distance (malignant + normal) as shown in the formula below.
+
+$$\text{distance ratio} = \frac{\text{distance normal}}{\text{distance normal} + \text{distance malignant}}$$
 
 ### KNN cosine distance
 
