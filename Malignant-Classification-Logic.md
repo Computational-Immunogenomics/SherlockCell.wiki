@@ -47,7 +47,7 @@ For the normal and malignant reference cells, a centroid is calculated by averag
 
 <br>
 
-To get a scaled score between 0 and 1, a distance ratio is calculated for each cell by dividing the distance to the normal centroid by the total distance (malignant + normal) as shown in the formula below.
+To get a scaled score between 0 and 1, a distance ratio is calculated for each cell by dividing the distance to the normal centroid by the total distance as shown in the formula below.
 
 $$\text{distance ratio} = \frac{\text{distance normal}}{\text{distance normal} + \text{distance malignant}}$$
 
