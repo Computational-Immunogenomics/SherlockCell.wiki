@@ -55,7 +55,7 @@ $$\text{distance ratio} = \frac{\text{distance normal}}{\text{distance normal} +
 To calculate the cosine distance score, a PCA is performed on the chromosome-arm-level matrix, and the average cosine distance to the k nearest malignant and normal reference cells is calculated.
 
 </figure>
-<img width="750" height="250" alt="heatmap_cos_distance" src="https://github.com/user-attachments/assets/0dc93339-653c-4530-9d53-369076044d57" />
+<img width="650" height="217" alt="heatmap_cos_distance" src="https://github.com/user-attachments/assets/0dc93339-653c-4530-9d53-369076044d57" />
 </figure>
 
 <br>
@@ -70,5 +70,5 @@ $$\text{cosine distance} = \frac{\text{cos. distance normal}}{\text{cos. distanc
 To identify malignant cells, a threshold is determined for each score distribution using a cutoff-finder algorithm with a specified strictness value. Cells that have a high correlation score (above the threshold) and high distance ratio will be defined as high confidence malignant cells. A cell will be classified as malignant-like if it has high distance ratio and cosine distance scores but low correlation. Moreover, if the cell has high correlation but low values in the other 2 scores it will also be classified as malignant-like.
 
 <br>
-<img width="900" height="352" alt="scores_distrib" src="https://github.com/user-attachments/assets/aaebdc85-a15e-49ba-916b-7684ec6c48a0" />
+<img width="800" height="313" alt="scores_distrib" src="https://github.com/user-attachments/assets/aaebdc85-a15e-49ba-916b-7684ec6c48a0" />
 <br>
