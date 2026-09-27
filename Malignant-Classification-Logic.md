@@ -42,16 +42,33 @@ For the normal and malignant reference cells, a centroid is calculated by averag
 </figure>
  <img width="900" height="480" alt="distance_centroids" src="https://github.com/user-attachments/assets/cf024d51-5533-4a43-9304-5d9219ed5eea" />
  <br><br>
- <figcaption><sub><i>Distance to centroids calculation. Malginant and normal centroids (left). For each cell (lightblue), the clipped to each centroid is calculated (right). </i></sub></figcaption><br>
+ <figcaption><sub><i>Distance to centroids calculation. Malginant and normal centroids (left). For each cell (lightblue), the clipped distaance to each centroid is calculated (right). </i></sub></figcaption><br>
 </figure>
 
 <br>
 
-To get a scaled score between 0 and 1, a distance ratio is calculated for each cell by dividing the distance to the normal centroid by the total distance as shown in the formula below.
+To get a scaled score between 0 and 1, a distance ratio is calculated for each cell by dividing the distance to the normal centroid by the total distance, as shown in the formula below:
 
 $$\text{distance ratio} = \frac{\text{distance normal}}{\text{distance normal} + \text{distance malignant}}$$
 
 ### KNN cosine distance
+To calculate the cosine distance score, a PCA is performed on the chromosome-arm-level matrix, and the average cosine distance to the k nearest malignant and normal reference cells is calculated.
+
+</figure>
+<img width="750" height="250" alt="heatmap_cos_distance" src="https://github.com/user-attachments/assets/0dc93339-653c-4530-9d53-369076044d57" />
+</figure>
+
+<br>
+
+Similarly as before, a scaled score is obtained: 
+
+$$\text{cosine distance} = \frac{\text{cos. distance normal}}{\text{cos. distance normal} + \text{cos. distance malignant}}$$
 
 
+## Defining malignant cells
 
+To identify malignant cells, a threshold is determined for each score distribution using a cutoff-finder algorithm with a specified strictness value. Cells that have a high correlation score (above the threshold) and high distance ratio will be defined as high confidence malignant cells. A cell will be classified as malignant-like if it has high distance ratio and cosine distance scores but low correlation. Moreover, if the cell has high correlation but low values in the other 2 scores it will also be classified as malignant-like.
+
+<br>
+<img width="900" height="352" alt="scores_distrib" src="https://github.com/user-attachments/assets/aaebdc85-a15e-49ba-916b-7684ec6c48a0" />
+<br>
