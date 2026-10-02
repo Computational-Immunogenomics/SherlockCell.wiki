@@ -67,8 +67,20 @@ $$\text{cosine distance} = \frac{\text{cos. distance normal}}{\text{cos. distanc
 
 ## Defining malignant cells
 
-To identify malignant cells, a threshold is determined for each score distribution using a cutoff-finder algorithm with a specified strictness value. Cells that have a high correlation score (above the threshold) and high distance ratio will be defined as high confidence malignant cells. A cell will be classified as malignant-like if it has high distance ratio and cosine distance scores but low correlation. Moreover, if the cell has high correlation but low values in the other 2 scores it will also be classified as malignant-like.
+To generate a preliminary malignant cell classification, a threshold is determined for each score distribution using a cutoff-finder algorithm with a specified strictness value. Cells that have a high correlation score (above the threshold) and high distance ratio will be defined as high confidence malignant cells. A cell will be classified as malignant-like if it has high distance ratio and cosine distance scores but low correlation. Moreover, if the cell has high correlation but low values in the other 2 scores it will also be classified as malignant-like.
 
 <br>
 <img width="800" height="313" alt="scores_distrib" src="https://github.com/user-attachments/assets/aaebdc85-a15e-49ba-916b-7684ec6c48a0" />
 <br>
+
+
+### KNN refining of CNV-based classification
+
+The preliminary classification is further refined using a k-nearest neighbors (KNN) algorithm. The rationale behind is that, due to transcriptional heterogeneity, tumor cells will form separate clusters from normal cells. By looking at the CNV classification of a cell's neighbors, the algorithm determines the KNN-based classification as malignant or normal.
+
+<br>
+<img width="1100" alt="malignant_classif_3UMAPS" src="https://github.com/user-attachments/assets/887ae40a-8a51-47d7-b699-cc2cce3ca72d" />
+<br>
+
+
+ 
