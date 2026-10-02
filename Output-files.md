@@ -18,10 +18,11 @@ The output for SwiftCNV is described in detail on its [documentation](https://gi
 ### malignant_classif
 This folder contains the results of the malignant classification and the reports.
 
-* dataset_classif.h5ad : anndata object with the results of the classification
-* boxplots_cnv_chrArms.pdf : boxplots showing the distribution of the CNV values per chromosome arm for the reference and query groups of each sample.
-* CNV_heatmap.png : heatmap showing the mean CNV values of each chromosome arm per sample.
-* CNV_heatmaps_samples.pdf : report showing the heat
+* `dataset_classif.h5ad` : anndata object with the results of the classification
+* `boxplots_cnv_chrArms.pdf` : boxplots showing the distribution of the CNV values per chromosome arm for the reference and query groups of each sample.
+* `CNV_heatmap.png` : heatmap showing the mean CNV values of each chromosome arm per sample.
+* `CNV_heatmaps_samples.pdf` : report showing the CNV heatmap with side annotations for cell types and classification steps for each sample.
+* `reannot_metrics_plots.pdf` : report showing the classification metrics in the UMAP embeddings as well as scores distributions for each sample.
 
 
 
