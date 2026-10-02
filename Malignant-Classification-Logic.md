@@ -79,7 +79,8 @@ To generate a preliminary malignant cell classification, a threshold is determin
 The preliminary classification is further refined using a k-nearest neighbors (KNN) algorithm. The rationale behind is that, due to transcriptional heterogeneity, tumor cells will form separate clusters from normal cells. By looking at the CNV classification of a cell's neighbors, the algorithm determines the KNN-based classification as malignant or normal.
 
 <br>
-<img width="1100" height="300" alt="malignant_classif_3UMAPS" src="https://github.com/user-attachments/assets/887ae40a-8a51-47d7-b699-cc2cce3ca72d" />
+<img width="1100" height="250" alt="malignant_classif_3UMAPS" src="https://github.com/user-attachments/assets/6c33c2cb-be88-4f2b-8e64-25c9a2f7fc36" />
 <br>
+
 
 
