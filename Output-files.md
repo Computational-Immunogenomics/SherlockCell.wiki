@@ -1,4 +1,4 @@
-Sherlock cells outputs many files at each step of the classification:
+Sherlock cells outputs many files for each step of the classification:
 
 ### scf_classif
 The pipeline will output a CSV file with a cell_name column and a predict column where 1 for Malignant and 0 Normal cells.
